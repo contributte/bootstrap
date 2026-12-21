@@ -54,7 +54,7 @@ class PluggableConfigurator extends Configurator
 	/**
 	 * Collect default parameters
 	 *
-	 * @return mixed[]
+	 * @return array<string, mixed>
 	 */
 	protected function getDefaultParameters(): array
 	{

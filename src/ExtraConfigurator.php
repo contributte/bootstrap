@@ -173,7 +173,7 @@ class ExtraConfigurator extends Configurator
 	{
 		// Given file name or default file path
 		$appDir = $this->staticParameters['appDir'] ?? null;
-		if ($fileName === null && $appDir === null)
+		if ($fileName === null && !is_string($appDir))
 
 			return;
 
@@ -213,7 +213,7 @@ class ExtraConfigurator extends Configurator
 	/**
 	 * Collect default parameters
 	 *
-	 * @return mixed[]
+	 * @return array<string, mixed>
 	 */
 	protected function getDefaultParameters(): array
 	{
